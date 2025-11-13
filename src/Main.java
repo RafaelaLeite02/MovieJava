@@ -13,51 +13,43 @@ public class Main {
         double saldo = scanner.nextDouble();
 
 
-        System.out.println("Dados iniciais do cliente: ");
-        System.out.println(" ");
-        System.out.println("Nome:  " + nome);
+        System.out.println("\nDados iniciais do cliente: ");
+        System.out.println("\nNome:  " + nome);
         System.out.println("Tipo de conta:  Corrente");
         System.out.println("Saldo inicial:  " + saldo);
 
         while(operacoes!=4){
 
-            System.out.println("Operações");
-            System.out.println(" ");
-            System.out.println("1 - Consultar saldo");
-            System.out.println("2 - Receber valor");
-            System.out.println("3 - Tranferir valor");
+            System.out.println("\nOperações");
+            System.out.println("\n1 - Consultar saldo");
+            System.out.println("2 - Receber valores");
+            System.out.println("3 - Tranferir valores");
             System.out.println("4 - Sair");
 
-            System.out.println(" ");
-            System.out.println("Digite a opção");
+            System.out.println("\nDigite a opção");
             operacoes = scanner.nextInt();
-            System.out.println(" ");
 
             if(operacoes <= 4) {
                 switch (operacoes) {
                     case 1:
-                        System.out.println("Saldo atual: R$ " + saldo);
-                        System.out.println(" ");
+                        System.out.println("\nSaldo atual: R$ " + saldo);
                         break;
                     case 2:
                         System.out.println("Informe o valor que quer receber: ");
                         double receber = scanner.nextDouble();
                         saldo += receber;
-                        System.out.println("Saldo atualizado: R$ " + saldo);
-                        System.out.println(" ");
+                        System.out.println("\nSaldo atualizado: R$ " + saldo);
                         break;
 
                     case 3:
                         System.out.println("Informe o valor que deseja transferir: ");
                         double transferir = scanner.nextDouble();
                         if (transferir > saldo) {
-                            System.out.println("Não a saldo o sulficiente para fazer a trasnferencia");
-                            System.out.println(" ");
+                            System.out.println("\nNão a saldo o suficiente para fazer a trasnferencia!");
                         } else {
                             saldo -= transferir;
 
-                            System.out.println("Saldo atualizado R$ " + saldo);
-                            System.out.println(" ");
+                            System.out.println("\nSaldo atualizado R$ " + saldo);
                         }
 
                         break;
@@ -66,8 +58,7 @@ public class Main {
 
                 }
             } else {
-                System.out.println("Opção invalida");
-                System.out.println(" ");
+                System.out.println("\nOpção invalida!");
             }
 
 
